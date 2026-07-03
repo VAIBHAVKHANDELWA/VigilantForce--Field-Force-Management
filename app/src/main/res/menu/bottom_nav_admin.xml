@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_admin_dashboard"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="Overview" />
+    <item
+        android:id="@+id/nav_allocate_stores"
+        android:icon="@android:drawable/ic_menu_add"
+        android:title="Allocations" />
+    <item
+        android:id="@+id/nav_payment_verify"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Verify Cache" />
+    <item
+        android:id="@+id/nav_manage_staff"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Sales Force" />
+    <item
+        android:id="@+id/nav_admin_reports"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="Analytics" />
+</menu>

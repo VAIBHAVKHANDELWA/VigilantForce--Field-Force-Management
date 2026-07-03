@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@+id/group_admin" android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_merchant_directory"
+            android:icon="@android:drawable/ic_menu_myplaces"
+            android:title="Merchant Directory" />
+        <item
+            android:id="@+id/nav_onboard_merchant"
+            android:icon="@android:drawable/ic_menu_add"
+            android:title="Onboard New Merchant" />
+    </group>
+
+    <group android:id="@+id/group_salesman" android:checkableBehavior="single" android:visible="false">
+        <item
+            android:id="@+id/nav_route_tasks"
+            android:icon="@android:drawable/ic_menu_agenda"
+            android:title="Today's Route Tasks" />
+        <item
+            android:id="@+id/nav_cash_drawer"
+            android:icon="@android:drawable/ic_menu_save"
+            android:title="My Cash Drawer" />
+        <item
+            android:id="@+id/nav_performance_profile"
+            android:icon="@android:drawable/ic_menu_manage"
+            android:title="My Performance Profile" />
+    </group>
+
+    <divider />
+
+    <item android:id="@+id/menu_staff_management" android:title="Staff Management">
+        <menu>
+            <item
+                android:id="@+id/nav_manage_staff_drawer"
+                android:icon="@android:drawable/ic_menu_view"
+                android:title="Manage Crew" />
+        </menu>
+    </item>
+</menu>

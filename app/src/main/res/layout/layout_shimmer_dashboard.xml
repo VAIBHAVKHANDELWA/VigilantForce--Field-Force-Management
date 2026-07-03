@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Mock Metrics Summary Card -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:alpha="0.2"
+        app:cardBackgroundColor="@android:color/darker_gray"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="0dp" />
+
+    <View
+        android:layout_width="150dp"
+        android:layout_height="24dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="24dp"
+        android:alpha="0.2"
+        android:background="@android:color/darker_gray" />
+
+    <!-- Mock List Items -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="vertical">
+
+        <include layout="@layout/item_shimmer_row" />
+        <include layout="@layout/item_shimmer_row" />
+        <include layout="@layout/item_shimmer_row" />
+        <include layout="@layout/item_shimmer_row" />
+
+    </LinearLayout>
+
+</LinearLayout>

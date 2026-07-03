@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.fieldforce.vigilantforce">
+    <!-- GPS Location Access -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <!-- Camera Hardware Access -->
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <!-- Background Sync Access -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <queries>
+        <package android:name="com.google.android.gms" />
+        <package android:name="com.android.vending" />
+        <intent>
+            <action android:name="com.google.android.gms.common.service.START" />
+        </intent>
+        <intent>
+            <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".VigilantForceApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.VigilantForce">
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.VigilantForce">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.VigilantForce" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.VigilantForce"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.checkin.CheckInActivity"
+            android:exported="false"
+            android:label="Check In" />
+        <activity
+            android:name=".ui.camera.WatermarkCameraActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            />
+
+        <activity
+            android:name=".ui.map.MapPickerActivity"
+            android:exported="false"
+            android:label="Select Location"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".ui.transaction.LogTransactionActivity"
+            android:exported="false"
+            android:label="Log Transaction" />
+
+        <activity
+            android:name=".ui.admin.AdminProgressActivity"
+            android:exported="false"
+            android:label="Field Tracking"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".ui.salesman.AddMerchantActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.salesman.CollectCashActivity"
+            android:exported="false"
+            android:label="Cash Collection"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+    </application>
+
+</manifest>
